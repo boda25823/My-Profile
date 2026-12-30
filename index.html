@@ -37,6 +37,10 @@ a.photo:hover,a.photo:focus-visible{color:#fff;outline:3px solid var(--accent)}
 .lightbox.open{display:flex}
 .lightbox img{max-width:100%;max-height:92vh;border-radius:.75rem;background:#fff}
 .lightbox .close{position:absolute;top:1rem;left:1rem;background:#fff;color:#000;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-weight:800;cursor:pointer}
+.projects{display:grid;gap:.75rem;margin:1rem 0;text-align:right}
+.project{border:1px solid var(--line);border-radius:1rem;padding:1rem;background:var(--bg)}
+.project b{display:block;font-size:1.1rem;margin-bottom:.25rem}
+.project span{color:var(--muted);font-size:.95rem}
 </style>
 </head>
 <body>
@@ -84,6 +88,20 @@ a.photo:hover,a.photo:focus-visible{color:#fff;outline:3px solid var(--accent)}
   <p>خلصت الأساسيات: HTML وCSS وJavaScript، وC++ وJava وDatabase منها SQL، وخلصت OOP وهياكل البيانات والخوارزميات.</p>
   <p>وحاليًا بتعلم PHP وFramework عشان أبني مشاريع كاملة من الصفر لحد ما تطلع Live.</p>
   <p>أنا مؤمن إن الشغل الصح بيبدأ بأساس قوي، وأنا ببني الأساس ده صح.</p>
+
+  <h2 style="font-size:1.3rem;margin-top:1.5rem">مشاريعي 💻</h2>
+  <p>عملت بعض المشاريع عشان أطبق اللي اتعلمته بإيدي، منها:</p>
+  <div class="projects">
+    <div class="project">
+      <b>🏦 Bank System</b>
+      <span>نظام بنكي كامل بـ C++ - إدارة حسابات، إيداع وسحب، وتحويل، وإدارة العملاء.</span>
+    </div>
+    <div class="project">
+      <b>📚 Library System - سيستم مكتبة</b>
+      <span>سيستم إدارة مكتبة - إضافة كتب، استعارة وإرجاع، وبحث، وإدارة الأعضاء.</span>
+    </div>
+  </div>
+
   <p>ودي لينكات التواصل الخاصة بيا:</p>
   <nav>
     <a class="cert" href="#cert">
